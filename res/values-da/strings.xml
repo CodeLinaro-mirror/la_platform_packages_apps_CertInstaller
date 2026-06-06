@@ -68,7 +68,7 @@
     <string name="certificate_capabilities_warning" msgid="4158609401937799110">"Bemærk! Udstederen af dette certifikat kan inspicere al trafik til og fra enheden."</string>
     <string name="wifi_title" msgid="8475811746333426489">"Wi-Fi-profil"</string>
     <string name="wifi_detail_title" msgid="3627332137252994395">"Info om %s"</string>
-    <string name="wifi_detail_label" msgid="3032151019356747583">"Info"</string>
+    <string name="wifi_detail_label" msgid="3032151019356747583">"Oplysninger"</string>
     <string name="wifi_install_label" msgid="1449629407724323233">"Installer"</string>
     <string name="wifi_installing_label" msgid="8387393993627129025">"Installerer"</string>
     <string name="wifi_cancel_label" msgid="1328748037608392134">"Annuller"</string>
@@ -77,7 +77,7 @@
     <string name="wifi_config_text" msgid="8259587306773310314">"Navn: %1$s\nFQDN: %2$s\nRoaming Consortiums: %3$s\nRealm: %4$s\nGodkendelsesmetode: EAP-%5$s\n"</string>
     <string name="wifi_ttls_config_text" msgid="2002413183253872168">"Brugernavn: %s\n"</string>
     <string name="wifi_tls_config_text" msgid="9062328536640168510">"Klientcertifikat:\n%1$s\nNøgle: %2$s\n"</string>
-    <string name="wifi_sim_config_text" msgid="1666019954520831840">"SIM: %s\n"</string>
+    <string name="wifi_sim_config_text" msgid="1666019954520831840">"SIM-kort: %s\n"</string>
     <string name="wifi_trust_config_text" msgid="5916047381475747783">"Tillidscertifikat:\n%s\n"</string>
     <string name="install_done_title" msgid="4822989918460334497">"Loginoplysningerne er installeret"</string>
     <string name="install_done" msgid="1522718684172097080">"Loginoplysningerne til <xliff:g id="NAME">%1$s</xliff:g> er nu føjet til de gemte Wi-Fi-netværk."</string>

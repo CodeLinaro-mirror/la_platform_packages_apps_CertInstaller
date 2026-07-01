@@ -144,7 +144,7 @@ class CredentialHelper {
     }
 
     void onRestoreStates(Bundle savedStates) {
-        mBundle = (HashMap) savedStates.getSerializable(DATA_KEY);
+        mBundle = (HashMap) savedStates.getSerializable(DATA_KEY, HashMap.class);
         mName = savedStates.getString(KeyChain.EXTRA_NAME);
         mUid = savedStates.getInt(Credentials.EXTRA_INSTALL_AS_UID, Process.INVALID_UID);
         String userKeyAlgorithm = savedStates.getString(USER_KEY_ALGORITHM);

@@ -142,7 +142,7 @@ public class CertInstaller extends Activity {
         } else {
             mCredentials.onRestoreStates(savedStates);
             mNextAction = (MyAction)
-                    savedStates.getSerializable(NEXT_ACTION_KEY);
+                    savedStates.getSerializable(NEXT_ACTION_KEY, MyAction.class);
         }
     }
 

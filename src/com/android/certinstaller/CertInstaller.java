@@ -353,12 +353,12 @@ public class CertInstaller extends Activity {
         // show progress bar and extract certs in a background thread
         showDialog(PROGRESS_BAR_DIALOG);
 
-        new AsyncTask<Void,Void,Boolean>() {
-            @Override protected Boolean doInBackground(Void... unused) {
+        new AsyncTask<Void,Void,Integer>() {
+            @Override protected Integer doInBackground(Void... unused) {
                 return mCredentials.extractPkcs12(password);
             }
-            @Override protected void onPostExecute(Boolean success) {
-                MyAction action = new OnExtractionDoneAction(success);
+            @Override protected void onPostExecute(Integer result) {
+                MyAction action = new OnExtractionDoneAction(result);
                 if (mState == STATE_PAUSED) {
                     // activity is paused; run it in next onResume()
                     mNextAction = action;
@@ -369,10 +369,10 @@ public class CertInstaller extends Activity {
         }.execute();
     }
 
-    private void onExtractionDone(boolean success) {
+    private void onExtractionDone(int result) {
         mNextAction = null;
         removeDialog(PROGRESS_BAR_DIALOG);
-        if (success) {
+        if (result == CredentialHelper.EXTRACT_RESULT_SUCCESS) {
             removeDialog(PKCS12_PASSWORD_DIALOG);
             if (isCalledBySettings()) {
                 if (validCertificateSelected()) {
@@ -386,7 +386,11 @@ public class CertInstaller extends Activity {
         } else {
             showDialog(PKCS12_PASSWORD_DIALOG);
             mView.setText(R.id.credential_password, "");
-            mView.showError(R.string.password_error);
+            if (result == CredentialHelper.EXTRACT_RESULT_WRONG_PASSWORD) {
+                mView.showError(R.string.password_error);
+            } else {
+                mView.showError(R.string.pkcs12_extraction_failed);
+            }
         }
     }
 
@@ -605,14 +609,14 @@ public class CertInstaller extends Activity {
     }
 
     private static class OnExtractionDoneAction implements MyAction {
-        private final boolean mSuccess;
+        private final int mResult;
 
-        OnExtractionDoneAction(boolean success) {
-            mSuccess = success;
+        OnExtractionDoneAction(int result) {
+            mResult = result;
         }
 
         public void run(CertInstaller host) {
-            host.onExtractionDone(mSuccess);
+            host.onExtractionDone(mResult);
         }
     }
 

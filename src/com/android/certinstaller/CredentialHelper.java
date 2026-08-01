@@ -375,12 +375,29 @@ class CredentialHelper {
         }
     }
 
-    boolean extractPkcs12(String password) {
+    static final int EXTRACT_RESULT_SUCCESS = 0;
+    static final int EXTRACT_RESULT_WRONG_PASSWORD = 1;
+    static final int EXTRACT_RESULT_OTHER_ERROR = 2;
+
+    int extractPkcs12(String password) {
         try {
-            return extractPkcs12Internal(new PasswordProtection(password.toCharArray()));
+            extractPkcs12Internal(new PasswordProtection(password.toCharArray()));
+            return EXTRACT_RESULT_SUCCESS;
         } catch (Exception e) {
             Log.w(TAG, "extractPkcs12(): " + e, e);
-            return false;
+            // The software "PKCS12" KeyStore provider in Android (BouncyCastle's
+            // PKCS12KeyStoreSpi) catches all internal exceptions, strips their type
+            // information, and flattens them into a generic java.io.IOException
+            // without setting the cause. Therefore, string matching on the exception
+            // message is the only feasible way to distinguish a wrong password
+            // from an unsupported algorithm or parsing failure.
+            String msg = e.toString();
+            if (msg.contains("mac invalid")
+                    || msg.contains("wrong password")
+                    || msg.contains("pad")) {
+                return EXTRACT_RESULT_WRONG_PASSWORD;
+            }
+            return EXTRACT_RESULT_OTHER_ERROR;
         }
     }
 

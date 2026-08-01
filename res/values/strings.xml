@@ -48,6 +48,8 @@
     <string name="n_cacrts">%d CA certificates</string>
 
     <string name="password_error">Type the correct password.</string>
+    <!-- Error message shown when extracting a PKCS12 file fails due to an unsupported algorithm or invalid file format. [CHAR LIMIT=NONE] -->
+    <string name="pkcs12_extraction_failed">Unsupported algorithm or invalid file.</string>
     <string name="password_empty_error">Type the password.</string>
     <string name="name_empty_error">Type a name.</string>
     <string name="name_char_error">Type a name that contains only letters and numbers.</string>

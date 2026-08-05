@@ -32,6 +32,8 @@
     <string name="one_cacrt" msgid="2667950425420663146">"één CA-certificaat"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"%d CA-certificaten"</string>
     <string name="password_error" msgid="2042471639556516356">"Typ het juiste wachtwoord."</string>
+    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
+    <skip />
     <string name="password_empty_error" msgid="591713406761723025">"Typ het wachtwoord."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"Typ een naam."</string>
     <string name="name_char_error" msgid="3176618568784938968">"Typ een naam die alleen letters en cijfers bevat."</string>

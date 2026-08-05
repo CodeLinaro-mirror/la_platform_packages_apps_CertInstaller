@@ -32,6 +32,8 @@
     <string name="one_cacrt" msgid="2667950425420663146">"адзін сертыфікат ЦС"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"Сертыфікаты ЦС: %d"</string>
     <string name="password_error" msgid="2042471639556516356">"Увядзіце правільны пароль."</string>
+    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
+    <skip />
     <string name="password_empty_error" msgid="591713406761723025">"Увядзіце пароль."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"Увядзіце назву."</string>
     <string name="name_char_error" msgid="3176618568784938968">"Увядзіце імя, якое змяшчае толькі літары і лічбы."</string>

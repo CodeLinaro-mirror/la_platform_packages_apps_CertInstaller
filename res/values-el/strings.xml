@@ -32,6 +32,8 @@
     <string name="one_cacrt" msgid="2667950425420663146">"πιστοποιητικό μίας αρχής πιστοποίησης"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"Πιστοποιητικά αρχών πιστοποίησης %d"</string>
     <string name="password_error" msgid="2042471639556516356">"Πληκτρολογήστε το σωστό κωδικό πρόσβασης."</string>
+    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
+    <skip />
     <string name="password_empty_error" msgid="591713406761723025">"Πληκτρολογήστε τον κωδικό πρόσβασης."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"Πληκτρολογήστε ένα όνομα."</string>
     <string name="name_char_error" msgid="3176618568784938968">"Πληκτρολογήστε ένα όνομα που περιέχει μόνο γράμματα και αριθμούς."</string>

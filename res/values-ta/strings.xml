@@ -32,8 +32,7 @@
     <string name="one_cacrt" msgid="2667950425420663146">"ஒரு CA சான்றிதழ்"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"%d CA சான்றிதழ்கள்"</string>
     <string name="password_error" msgid="2042471639556516356">"சரியான கடவுச்சொல்லை உள்ளிடவும்."</string>
-    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
-    <skip />
+    <string name="pkcs12_extraction_failed" msgid="7787577940177443398">"ஆதரிக்கப்படாத அல்காரிதம் அல்லது தவறான ஃபைல்."</string>
     <string name="password_empty_error" msgid="591713406761723025">"கடவுச்சொல்லை உள்ளிடவும்."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"பெயரை உள்ளிடவும்."</string>
     <string name="name_char_error" msgid="3176618568784938968">"எழுத்துகள் மற்றும் எண்கள் மட்டுமே உள்ள பெயரை உள்ளிடவும்."</string>

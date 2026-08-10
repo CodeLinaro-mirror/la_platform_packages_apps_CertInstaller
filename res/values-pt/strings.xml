@@ -32,8 +32,7 @@
     <string name="one_cacrt" msgid="2667950425420663146">"um certificado de CA"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"%d certificados CA"</string>
     <string name="password_error" msgid="2042471639556516356">"Digite a senha correta."</string>
-    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
-    <skip />
+    <string name="pkcs12_extraction_failed" msgid="7787577940177443398">"Algoritmo incompatível ou arquivo inválido."</string>
     <string name="password_empty_error" msgid="591713406761723025">"Digite a senha."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"Digite um nome."</string>
     <string name="name_char_error" msgid="3176618568784938968">"Digite um nome que contenha apenas letras e números."</string>

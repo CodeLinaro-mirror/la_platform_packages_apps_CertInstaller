@@ -32,8 +32,7 @@
     <string name="one_cacrt" msgid="2667950425420663146">"ໃບຮັບຮອງ CA ໜຶ່ງໃບ"</string>
     <string name="n_cacrts" msgid="2141498640685639208">"%d ໃບຮັບຮອງ CA"</string>
     <string name="password_error" msgid="2042471639556516356">"ພິມລະຫັດຜ່ານທີ່ຖືກຕ້ອງ."</string>
-    <!-- no translation found for pkcs12_extraction_failed (7787577940177443398) -->
-    <skip />
+    <string name="pkcs12_extraction_failed" msgid="7787577940177443398">"ອະກໍຣິທຶມທີ່ບໍ່ຮອງຮັບ ຫຼື ໄຟລ໌ບໍ່ຖືກຕ້ອງ."</string>
     <string name="password_empty_error" msgid="591713406761723025">"ພິມລະຫັດຜ່ານ."</string>
     <string name="name_empty_error" msgid="3808800768660110354">"ພິມຊື່."</string>
     <string name="name_char_error" msgid="3176618568784938968">"ພິມຊື່ທີ່ມີພຽງແຕ່ໂຕອັກສອນ ແລະໂຕເລກ."</string>

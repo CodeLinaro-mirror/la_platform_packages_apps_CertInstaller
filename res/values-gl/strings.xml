@@ -17,7 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name" msgid="9095072584761066851">"Instalador de certificado"</string>
-    <string name="pick_file_title" msgid="4481949485108233297">"Escoller un certificado"</string>
+    <string name="pick_file_title" msgid="4481949485108233297">"Escolle un certificado"</string>
     <string name="pkcs12_password_dialog_title" msgid="5997624645207427161">"Extraer certificado"</string>
     <string name="extracting_pkcs12" msgid="1881267738821799771">"Extraendo..."</string>
     <string name="pkcs12_file_password_dialog_title" msgid="8102721384767269510">"Extraer de %s"</string>

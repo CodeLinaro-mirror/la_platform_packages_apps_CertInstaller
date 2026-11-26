@@ -97,6 +97,7 @@ public class CertInstallerMain extends PreferenceActivity {
             String installAsUserClassName = getPackageName() + INSTALL_CERT_AS_USER_CLASS;
             if (bundle != null && !installAsUserClassName.equals(calledClass)) {
                 bundle.remove(Credentials.EXTRA_INSTALL_AS_UID);
+                intent.removeExtra(Credentials.EXTRA_INSTALL_AS_UID);
             }
 
             // If bundle is empty of any actual credentials, ask user to open.
